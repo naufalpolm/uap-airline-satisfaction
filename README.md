@@ -43,4 +43,4 @@ Evaluasi dilakukan pada **25.976 data uji**:
 - Perbedaan distribusi kelas pada data latih (kelas `neutral or dissatisfied` lebih banyak dibandingkan `satisfied`) membuat nilai *Recall* pada kelas `Neutral/Dissatisfied` lebih tinggi (0,98) dibanding kelas `Satisfied` (0,94) di kedua model.
 
 ## e. Tautan Demo Langsung
-- Aplikasi Web Streamlit: *(isi tautan Streamlit Community Cloud kamu setelah deploy)*
+- Aplikasi Web Streamlit: https://airline-satisfaction-uap.streamlit.app/
